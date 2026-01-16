@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    /* Critical for the glide effect */
+    scroll-behavior: smooth !important;
+    /* Stops navbar from covering titles */
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    /* Resetting all Vite defaults */
+    @apply bg-white text-zinc-900 font-sans antialiased m-0 p-0;
+    display: block !important;
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+::selection {
+  @apply bg-champagne text-white;
+}
+
+img {
+  @apply block max-w-full h-auto;
+}
