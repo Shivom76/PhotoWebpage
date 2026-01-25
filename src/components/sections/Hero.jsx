@@ -17,11 +17,11 @@ const Hero = () => (
       className="relative z-10 text-center px-4"
     >
       <h2 className="text-white text-5xl md:text-8xl font-serif mb-8 leading-tight">
-        Capturing Legacy, <br/> <span className="italic">Not Just Moments.</span>
+        Capturing Legacy, <br/> <span className="italic">Not JUST Moments.</span>
       </h2>
-      <button className="bg-champagne text-white px-8 py-4 uppercase tracking-widest text-xs transition-all duration-300 hover:tracking-[0.4em] hover:bg-black">
+      {/* <button className="bg-champagne text-white px-8 py-4 uppercase tracking-widest text-xs transition-all duration-300 hover:tracking-[0.4em] hover:bg-black">
         Check Availability
-      </button>
+      </button> */}
     </motion.div>
   </section>
 );

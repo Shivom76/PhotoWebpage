@@ -34,7 +34,7 @@ const Contact = () =>{
             <input type="text" placeholder="VENUE" name="venue" className="border-b border-zinc-300 py-3 focus:border-[#D4AF37] outline-none transition-colors uppercase text-xs tracking-widest" />
           </div>
           <textarea rows="4" placeholder="TELL US YOUR VISION" name="vision" className="border-b border-zinc-300 py-3 focus:border-[#D4AF37] outline-none transition-colors uppercase text-xs tracking-widest" />
-          <button className="mt-8 bg-black text-white py-4 hover:bg-[#D4AF37] transition-colors uppercase tracking-[0.3em] text-xs">Send Inquiry</button>
+          <button className="mt-8 bg-black text-white py-4 hover:bg-[#D4AF37] transition-colors uppercase tracking-[0.3em] text-xs">Send Inquiry through <i className="fa-brands fa-whatsapp text-sm"></i></button>
         </form>
       </div>
     </section>
