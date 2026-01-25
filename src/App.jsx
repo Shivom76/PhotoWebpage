@@ -7,6 +7,7 @@ import Investment from './components/sections/Investment';
 import Contact from './components/sections/Contact';
 
 function App() {
+
   return (
     <div className="bg-white selection:bg-champagne selection:text-white">
       {/* The sticky navigation */}
