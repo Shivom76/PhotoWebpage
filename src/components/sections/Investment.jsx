@@ -7,9 +7,9 @@ const Investment = () => (
         </div>
         <div className="grid md:grid-cols-3 gap-12 text-center">
           {[
-            { name: "The Intimate", price: "5,500" },
-            { name: "The Signature", price: "8,500" },
-            { name: "The Grand", price: "12,000" }
+            { name: "Wedding Plan", price: "5,500" },
+            { name: "Party Time", price: "8,500" },
+            { name: "Grand Ceremony", price: "12,000" }
           ].map((plan, i) => (
             <div key={i} className="border-t border-zinc-200 pt-8 group">
               <h4 className="font-serif text-xl mb-2">{plan.name}</h4>
